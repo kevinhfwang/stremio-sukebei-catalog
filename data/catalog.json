@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T08:33:59+00:00",
+ "updated_at": "2026-11-28T18:52:34+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -109,7 +109,7 @@
    "url": "https://sukebei.nyaa.si/?page=rss&q=tt-jav&s=seeders&o=desc"
   }
  ],
- "count": 1126,
+ "count": 1128,
  "items": {
   "2ddc7119ca7a45812067338ddab2cdc9ed47db06": {
    "id": "2ddc7119ca7a45812067338ddab2cdc9ed47db06",
@@ -14595,7 +14595,7 @@
     "学生",
     "泄密"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "38cb4dc1cb17a030836778fdc51b9a4d95c4757d": {
    "id": "38cb4dc1cb17a030836778fdc51b9a4d95c4757d",
@@ -14610,7 +14610,8 @@
    "first_seen": "2026-11-18T05:55:57.809534+00:00",
    "keywords": [
     "泄密"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "655937a9d50666778528aadb32858d70138335fc": {
    "id": "655937a9d50666778528aadb32858d70138335fc",
@@ -14625,7 +14626,8 @@
    "first_seen": "2026-11-18T05:55:57.809685+00:00",
    "keywords": [
     "泄密"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "cf49eff507bc8c02a9d8de4fba39b81e164418c4": {
    "id": "cf49eff507bc8c02a9d8de4fba39b81e164418c4",
@@ -14640,7 +14642,8 @@
    "first_seen": "2026-11-18T05:55:57.809703+00:00",
    "keywords": [
     "泄密"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "c829fb99ba7ba4eebbe574c40b5dc2fac448de56": {
    "id": "c829fb99ba7ba4eebbe574c40b5dc2fac448de56",
@@ -17330,6 +17333,36 @@
    "keywords": [
     "tt-jav"
    ]
+  },
+  "fa36cbca98cfb8d234294b6bd683473245fa55e6": {
+   "id": "fa36cbca98cfb8d234294b6bd683473245fa55e6",
+   "name": "【1080P】無論多少次都想玷污松井日奈子",
+   "infoHash": "fa36cbca98cfb8d234294b6bd683473245fa55e6",
+   "seeders": 1,
+   "nyaa_category": "JAV",
+   "link": "https://sukebei.nyaa.si/download/4773843.torrent",
+   "size": "13.1GB",
+   "poster": "",
+   "keyword": "tt-jav",
+   "first_seen": "2026-11-28T18:16:36.167788+00:00",
+   "keywords": [
+    "tt-jav"
+   ]
+  },
+  "fec7a614e1074a027fc644ccdb71cf519f93660a": {
+   "id": "fec7a614e1074a027fc644ccdb71cf519f93660a",
+   "name": "【1080P】最喜歡大叔的敏感失禁娘的快樂中出會",
+   "infoHash": "fec7a614e1074a027fc644ccdb71cf519f93660a",
+   "seeders": 1,
+   "nyaa_category": "JAV",
+   "link": "https://sukebei.nyaa.si/download/4773741.torrent",
+   "size": "5.87GB",
+   "poster": "",
+   "keyword": "tt-jav",
+   "first_seen": "2026-11-28T18:16:36.167829+00:00",
+   "keywords": [
+    "tt-jav"
+   ]
   }
  },
  "catalogs": {
@@ -18265,7 +18298,9 @@
    "d4de1acc707d69dc45b84ddfd629166233b1451d",
    "444d682d6621c68c0153eda51e7735250c9c81f2",
    "835d2e9b345ed88d5959319d972137f611019c1e",
-   "ff1538c1e708a1c6741a6bbd66eaa6154068567e"
+   "ff1538c1e708a1c6741a6bbd66eaa6154068567e",
+   "fa36cbca98cfb8d234294b6bd683473245fa55e6",
+   "fec7a614e1074a027fc644ccdb71cf519f93660a"
   ]
  }
 }
