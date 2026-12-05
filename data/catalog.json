@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T00:42:05+00:00",
+ "updated_at": "2026-12-05T07:51:56+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -16949,7 +16949,7 @@
    "keywords": [
     "反差"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "b3666597d65065d34244b256b6b7e15704c60d40": {
    "id": "b3666597d65065d34244b256b6b7e15704c60d40",
@@ -18810,7 +18810,8 @@
    "first_seen": "2026-12-04T12:58:27.560591+00:00",
    "keywords": [
     "泄密"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "dae92cca0154086a4bff6a6a897a6e6cc41d510b": {
    "id": "dae92cca0154086a4bff6a6a897a6e6cc41d510b",
@@ -20800,7 +20801,7 @@
    "keywords": [
     "学生"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "95e01a5799d65a1b6717b8c9a184338df0dbb6d1": {
    "id": "95e01a5799d65a1b6717b8c9a184338df0dbb6d1",
@@ -20815,7 +20816,8 @@
    "first_seen": "2026-12-04T12:58:44.320637+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "a8f69fcf5513e9d478795a7ca17f904c22f6843f": {
    "id": "a8f69fcf5513e9d478795a7ca17f904c22f6843f",
@@ -20825,12 +20827,13 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4776165",
    "size": "843.4 MiB",
-   "poster": "",
+   "poster": "https://c0.jdbstatic.com/covers/2d/2D3dP.jpg",
    "keyword": "学生",
    "first_seen": "2026-12-04T12:58:44.320917+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "javdb"
   },
   "7b9a3db64576e91310a5ea307ffab7a8fb741105": {
    "id": "7b9a3db64576e91310a5ea307ffab7a8fb741105",
@@ -21582,13 +21585,13 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4777916",
    "size": "1.3 GiB",
-   "poster": "",
+   "poster": "https://github.com/kevinhfwang/stremio-sukebei-catalog/releases/download/covers/92a38efd.jpg",
    "keyword": "直播",
    "first_seen": "2026-12-04T12:58:50.242754+00:00",
    "keywords": [
     "直播"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "bt"
   },
   "2d197ea33a3d338ab210fe5277d5fb810094483c": {
    "id": "2d197ea33a3d338ab210fe5277d5fb810094483c",
@@ -21869,13 +21872,13 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4777839",
    "size": "8.6 GiB",
-   "poster": "",
+   "poster": "https://github.com/kevinhfwang/stremio-sukebei-catalog/releases/download/covers/6e715d10.png",
    "keyword": "反差",
    "first_seen": "2026-12-04T12:58:55.757115+00:00",
    "keywords": [
     "反差"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "bt"
   },
   "b10b6f594e950b04816e4e903ffe413d31ecf3b1": {
    "id": "b10b6f594e950b04816e4e903ffe413d31ecf3b1",
