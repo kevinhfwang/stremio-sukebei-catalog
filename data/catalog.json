@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T08:34:26+00:00",
+ "updated_at": "2026-12-07T23:40:42+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -109,7 +109,7 @@
    "url": "https://sukebei.nyaa.si/?page=rss&q=tt-jav&s=seeders&o=desc"
   }
  ],
- "count": 1635,
+ "count": 1636,
  "items": {
   "ebcf0f0fab9ebd5912a10b37a542977143170a78": {
    "id": "ebcf0f0fab9ebd5912a10b37a542977143170a78",
@@ -19770,7 +19770,8 @@
    "first_seen": "2026-12-04T12:58:44.320829+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "10acb63fa4328b10aaa388436675667f8012d8e9": {
    "id": "10acb63fa4328b10aaa388436675667f8012d8e9",
@@ -22605,7 +22606,8 @@
    "keywords": [
     "反差",
     "泄密"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "30c251b39905b02e46d5197306c9c950177fb839": {
    "id": "30c251b39905b02e46d5197306c9c950177fb839",
@@ -22637,7 +22639,7 @@
    "keywords": [
     "泄密"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "961551d9b8f4861dea9ceb4d7cec5ca369461635": {
    "id": "961551d9b8f4861dea9ceb4d7cec5ca369461635",
@@ -22652,7 +22654,8 @@
    "first_seen": "2026-12-06T16:49:24.703932+00:00",
    "keywords": [
     "泄密"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "b73ef9016fd71867213dfb662e72ada0035e164c": {
    "id": "b73ef9016fd71867213dfb662e72ada0035e164c",
@@ -23346,7 +23349,8 @@
    "first_seen": "2026-12-06T16:49:33.843799+00:00",
    "keywords": [
     "网红"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "0e209ea6f5188598e3cbfd15c101f5f825d6f5c0": {
    "id": "0e209ea6f5188598e3cbfd15c101f5f825d6f5c0",
@@ -24236,7 +24240,8 @@
    "first_seen": "2026-12-06T16:49:47.899204+00:00",
    "keywords": [
     "反差"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "ea6bb749cd52ddf0a926917851161754663aefbb": {
    "id": "ea6bb749cd52ddf0a926917851161754663aefbb",
@@ -24969,6 +24974,21 @@
    "poster": "",
    "keyword": "tt-jav",
    "first_seen": "2026-12-07T07:52:12.652079+00:00",
+   "keywords": [
+    "tt-jav"
+   ]
+  },
+  "093416cc8cc5848392d10918b3af5ecb8f4a554a": {
+   "id": "093416cc8cc5848392d10918b3af5ecb8f4a554a",
+   "name": "【1080P】自主製作白晝少●生中出強●",
+   "infoHash": "093416cc8cc5848392d10918b3af5ecb8f4a554a",
+   "seeders": 1,
+   "nyaa_category": "JAV",
+   "link": "https://sukebei.nyaa.si/download/4780526.torrent",
+   "size": "5.61GB",
+   "poster": "",
+   "keyword": "tt-jav",
+   "first_seen": "2026-12-07T23:01:33.148365+00:00",
    "keywords": [
     "tt-jav"
    ]
@@ -26104,7 +26124,8 @@
    "12b43cdd88abea6bd7178492db357936b028d1d7",
    "5a6403f33dbf5ffde19debb47701aa73d4ddc90d",
    "5ff735b5a4e95e0ecbda70fb6e8b43322fbbbb6c",
-   "a1d41e84540f1bf63672530b62e662ba039dce5e"
+   "a1d41e84540f1bf63672530b62e662ba039dce5e",
+   "093416cc8cc5848392d10918b3af5ecb8f4a554a"
   ]
  }
 }
