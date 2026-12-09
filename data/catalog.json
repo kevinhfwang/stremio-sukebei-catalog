@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T12:06:18+00:00",
+ "updated_at": "2026-12-09T03:48:59+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -22670,7 +22670,8 @@
    "first_seen": "2026-12-06T16:49:24.703961+00:00",
    "keywords": [
     "泄密"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "ab35d9418d0e8a31f8fcf294cf99ea75fa1c407e": {
    "id": "ab35d9418d0e8a31f8fcf294cf99ea75fa1c407e",
@@ -23365,7 +23366,8 @@
    "first_seen": "2026-12-06T16:49:33.843758+00:00",
    "keywords": [
     "网红"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "3b7f6c48dcb9365cfee4d9965f04c6c3e21a4f8d": {
    "id": "3b7f6c48dcb9365cfee4d9965f04c6c3e21a4f8d",
@@ -23713,7 +23715,7 @@
    "keywords": [
     "学生"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "52f2e7c014d0e991f647fb063ebc6e95e3112c7d": {
    "id": "52f2e7c014d0e991f647fb063ebc6e95e3112c7d",
@@ -24044,7 +24046,8 @@
    "first_seen": "2026-12-06T16:49:43.343792+00:00",
    "keywords": [
     "直播"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "d08a7473d7f74113e555f2be0b83b2835196e5b7": {
    "id": "d08a7473d7f74113e555f2be0b83b2835196e5b7",
@@ -24273,7 +24276,8 @@
    "first_seen": "2026-12-06T16:49:47.899534+00:00",
    "keywords": [
     "反差"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "2765fb8ea666e849dd77e6f3a511bc6668329415": {
    "id": "2765fb8ea666e849dd77e6f3a511bc6668329415",
@@ -24288,7 +24292,8 @@
    "first_seen": "2026-12-06T16:49:47.899382+00:00",
    "keywords": [
     "反差"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "1800d6641ab9b85410d6415b0aede87d9f2710cb": {
    "id": "1800d6641ab9b85410d6415b0aede87d9f2710cb",
