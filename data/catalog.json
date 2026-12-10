@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T23:08:10+00:00",
+ "updated_at": "2026-12-10T14:46:46+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -25043,7 +25043,8 @@
    "first_seen": "2026-12-09T23:05:12.852745+00:00",
    "keywords": [
     "泄密"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "1fd7ea30a3566af4751df1aa8754e43b0ed3d9b1": {
    "id": "1fd7ea30a3566af4751df1aa8754e43b0ed3d9b1",
@@ -26188,7 +26189,8 @@
    "first_seen": "2026-12-09T23:05:17.460375+00:00",
    "keywords": [
     "国产"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "b36ba6620b4edcb03470646428af776d3506142d": {
    "id": "b36ba6620b4edcb03470646428af776d3506142d",
@@ -26264,7 +26266,8 @@
    "first_seen": "2026-12-09T23:05:22.018229+00:00",
    "keywords": [
     "网红"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "0bfbc7088543877805893a110aec76bd5ae90a35": {
    "id": "0bfbc7088543877805893a110aec76bd5ae90a35",
@@ -26279,7 +26282,8 @@
    "first_seen": "2026-12-09T23:05:22.018289+00:00",
    "keywords": [
     "网红"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "fee898d000793419813ac3c385038dc7c7a57689": {
    "id": "fee898d000793419813ac3c385038dc7c7a57689",
@@ -26612,13 +26616,13 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4780395",
    "size": "4.2 GiB",
-   "poster": "",
+   "poster": "https://github.com/kevinhfwang/stremio-sukebei-catalog/releases/download/covers/67673473.png",
    "keyword": "学生",
    "first_seen": "2026-12-09T23:05:26.739404+00:00",
    "keywords": [
     "学生"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "bt"
   },
   "3a1819c964a45f8865da0596d6c14ae57936ef6a": {
    "id": "3a1819c964a45f8865da0596d6c14ae57936ef6a",
@@ -26665,7 +26669,8 @@
    "first_seen": "2026-12-09T23:05:26.739125+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "ec573527b06f08a5b53a484623ab49c9bb73de2e": {
    "id": "ec573527b06f08a5b53a484623ab49c9bb73de2e",
