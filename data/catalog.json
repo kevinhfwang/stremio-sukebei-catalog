@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T14:46:46+00:00",
+ "updated_at": "2026-12-11T09:38:17+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -25038,13 +25038,13 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4780974",
    "size": "842.8 MiB",
-   "poster": "",
+   "poster": "https://github.com/kevinhfwang/stremio-sukebei-catalog/releases/download/covers/ab75bede.jpg",
    "keyword": "泄密",
    "first_seen": "2026-12-09T23:05:12.852745+00:00",
    "keywords": [
     "泄密"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "bt"
   },
   "1fd7ea30a3566af4751df1aa8754e43b0ed3d9b1": {
    "id": "1fd7ea30a3566af4751df1aa8754e43b0ed3d9b1",
@@ -25060,7 +25060,8 @@
    "keywords": [
     "学生",
     "泄密"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "0c88a3052ce19b72625ee55464c64840f15dbe8b": {
    "id": "0c88a3052ce19b72625ee55464c64840f15dbe8b",
@@ -25076,7 +25077,8 @@
    "keywords": [
     "反差",
     "泄密"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "c6e0092db3bb5973e53856e89ca852e31c696c50": {
    "id": "c6e0092db3bb5973e53856e89ca852e31c696c50",
@@ -26277,13 +26279,13 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4781671",
    "size": "2.4 GiB",
-   "poster": "",
+   "poster": "https://github.com/kevinhfwang/stremio-sukebei-catalog/releases/download/covers/0bfbc708.png",
    "keyword": "网红",
    "first_seen": "2026-12-09T23:05:22.018289+00:00",
    "keywords": [
     "网红"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "bt"
   },
   "fee898d000793419813ac3c385038dc7c7a57689": {
    "id": "fee898d000793419813ac3c385038dc7c7a57689",
@@ -26685,7 +26687,8 @@
    "first_seen": "2026-12-09T23:05:26.738951+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "bf828cf73c73900de091f6c85a2909fc3d8dcca7": {
    "id": "bf828cf73c73900de091f6c85a2909fc3d8dcca7",
@@ -26700,7 +26703,8 @@
    "first_seen": "2026-12-09T23:05:26.739114+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "599b5c434aaab5389da02581aa9057dd25949a1d": {
    "id": "599b5c434aaab5389da02581aa9057dd25949a1d",
