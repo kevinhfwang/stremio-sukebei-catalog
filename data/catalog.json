@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T09:38:17+00:00",
+ "updated_at": "2026-12-12T02:56:49+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -109,7 +109,7 @@
    "url": "https://sukebei.nyaa.si/?page=rss&q=tt-jav&s=seeders&o=desc"
   }
  ],
- "count": 1851,
+ "count": 1854,
  "items": {
   "669d9e7df3ca5143906f2e4092df614cd6ec4bdb": {
    "id": "669d9e7df3ca5143906f2e4092df614cd6ec4bdb",
@@ -25054,14 +25054,14 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4780467",
    "size": "295.6 MiB",
-   "poster": "",
+   "poster": "https://github.com/kevinhfwang/stremio-sukebei-catalog/releases/download/covers/1fd7ea30.jpg",
    "keyword": "学生",
    "first_seen": "2026-12-09T23:05:12.852961+00:00",
    "keywords": [
     "学生",
     "泄密"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "bt"
   },
   "0c88a3052ce19b72625ee55464c64840f15dbe8b": {
    "id": "0c88a3052ce19b72625ee55464c64840f15dbe8b",
@@ -25071,14 +25071,14 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4780915",
    "size": "972.0 MiB",
-   "poster": "",
+   "poster": "https://github.com/kevinhfwang/stremio-sukebei-catalog/releases/download/covers/0c88a305.png",
    "keyword": "反差",
    "first_seen": "2026-12-09T23:05:12.852791+00:00",
    "keywords": [
     "反差",
     "泄密"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "bt"
   },
   "c6e0092db3bb5973e53856e89ca852e31c696c50": {
    "id": "c6e0092db3bb5973e53856e89ca852e31c696c50",
@@ -27551,7 +27551,8 @@
    "first_seen": "2026-12-09T23:05:36.112711+00:00",
    "keywords": [
     "反差"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "445cf730d12e0e6719a70cfb5ac3b4b5ea0c1582": {
    "id": "445cf730d12e0e6719a70cfb5ac3b4b5ea0c1582",
@@ -28269,6 +28270,51 @@
    "poster": "",
    "keyword": "tt-jav",
    "first_seen": "2026-12-09T23:05:50.884139+00:00",
+   "keywords": [
+    "tt-jav"
+   ]
+  },
+  "5a1763d5342a8d340797374b37a675584f3913f7": {
+   "id": "5a1763d5342a8d340797374b37a675584f3913f7",
+   "name": "HSM-017.mp4",
+   "infoHash": "5a1763d5342a8d340797374b37a675584f3913f7",
+   "seeders": 1,
+   "nyaa_category": "JAV",
+   "link": "https://file.nanojav.com/torrents/5a1763d5342a8d340797374b37a675584f3913f7/tokyotosho/nanojav.com.hsm-017.6gb.torrent",
+   "size": "5.74GB",
+   "poster": "",
+   "keyword": "tt-jav",
+   "first_seen": "2026-12-12T02:52:36.619111+00:00",
+   "keywords": [
+    "tt-jav"
+   ]
+  },
+  "21ca2e46cb6fe811f73eecdee703c5a95c1cb5ce": {
+   "id": "21ca2e46cb6fe811f73eecdee703c5a95c1cb5ce",
+   "name": "KMHRS-024.mp4",
+   "infoHash": "21ca2e46cb6fe811f73eecdee703c5a95c1cb5ce",
+   "seeders": 1,
+   "nyaa_category": "JAV",
+   "link": "https://file.nanojav.com/torrents/21ca2e46cb6fe811f73eecdee703c5a95c1cb5ce/tokyotosho/nanojav.com.kmhrs-024.6gb.torrent",
+   "size": "5.86GB",
+   "poster": "",
+   "keyword": "tt-jav",
+   "first_seen": "2026-12-12T02:52:36.619149+00:00",
+   "keywords": [
+    "tt-jav"
+   ]
+  },
+  "3cc70366354d3a013ace728de3dab6ea33c0672c": {
+   "id": "3cc70366354d3a013ace728de3dab6ea33c0672c",
+   "name": "【1080P】保護女子集團寄養親轉讓會 給無依無靠的女兒們希望。能當場確認5個小●穴並帶回家的超糟糕設施潛入",
+   "infoHash": "3cc70366354d3a013ace728de3dab6ea33c0672c",
+   "seeders": 1,
+   "nyaa_category": "JAV",
+   "link": "https://sukebei.nyaa.si/download/4783553.torrent",
+   "size": "6.04GB",
+   "poster": "",
+   "keyword": "tt-jav",
+   "first_seen": "2026-12-12T02:52:36.619164+00:00",
    "keywords": [
     "tt-jav"
    ]
@@ -29424,7 +29470,10 @@
    "fea5b292d5ccc4db3ccc972d57b316244fac6038",
    "532a18d1bc710a6480ca33b45e37e2c7a65e16bc",
    "286148453a8a3e3b1c8fc1cf96590d82b038933b",
-   "7fb53dab92af702268dbb1dae05a82c8cc8c3c59"
+   "7fb53dab92af702268dbb1dae05a82c8cc8c3c59",
+   "5a1763d5342a8d340797374b37a675584f3913f7",
+   "21ca2e46cb6fe811f73eecdee703c5a95c1cb5ce",
+   "3cc70366354d3a013ace728de3dab6ea33c0672c"
   ]
  }
 }
