@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T01:23:05+00:00",
+ "updated_at": "2026-12-13T13:26:36+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -109,7 +109,7 @@
    "url": "https://sukebei.nyaa.si/?page=rss&q=tt-jav&s=seeders&o=desc"
   }
  ],
- "count": 1852,
+ "count": 1853,
  "items": {
   "3eda6afeb0f5635a5d29d3c76db62554d9037868": {
    "id": "3eda6afeb0f5635a5d29d3c76db62554d9037868",
@@ -24242,13 +24242,13 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4779204",
    "size": "658.3 MiB",
-   "poster": "",
+   "poster": "https://github.com/kevinhfwang/stremio-sukebei-catalog/releases/download/covers/2765fb8e.png",
    "keyword": "反差",
    "first_seen": "2026-12-06T16:49:47.899382+00:00",
    "keywords": [
     "反差"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "bt"
   },
   "1800d6641ab9b85410d6415b0aede87d9f2710cb": {
    "id": "1800d6641ab9b85410d6415b0aede87d9f2710cb",
@@ -28288,6 +28288,21 @@
    "keywords": [
     "tt-jav"
    ]
+  },
+  "bdbcf373bb43d6389428a1339aa0826816da3158": {
+   "id": "bdbcf373bb43d6389428a1339aa0826816da3158",
+   "name": "【1080P】大叔……真糟糕。無知的少女，理所當然地被大叔們射上精液",
+   "infoHash": "bdbcf373bb43d6389428a1339aa0826816da3158",
+   "seeders": 1,
+   "nyaa_category": "JAV",
+   "link": "https://sukebei.nyaa.si/download/4784862.torrent",
+   "size": "4.42GB",
+   "poster": "",
+   "keyword": "tt-jav",
+   "first_seen": "2026-12-13T13:20:45.879382+00:00",
+   "keywords": [
+    "tt-jav"
+   ]
   }
  },
  "catalogs": {
@@ -29441,7 +29456,8 @@
    "7fb53dab92af702268dbb1dae05a82c8cc8c3c59",
    "5a1763d5342a8d340797374b37a675584f3913f7",
    "21ca2e46cb6fe811f73eecdee703c5a95c1cb5ce",
-   "3cc70366354d3a013ace728de3dab6ea33c0672c"
+   "3cc70366354d3a013ace728de3dab6ea33c0672c",
+   "bdbcf373bb43d6389428a1339aa0826816da3158"
   ]
  }
 }
