@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T02:56:49+00:00",
+ "updated_at": "2026-12-13T01:23:05+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -109,38 +109,8 @@
    "url": "https://sukebei.nyaa.si/?page=rss&q=tt-jav&s=seeders&o=desc"
   }
  ],
- "count": 1854,
+ "count": 1852,
  "items": {
-  "669d9e7df3ca5143906f2e4092df614cd6ec4bdb": {
-   "id": "669d9e7df3ca5143906f2e4092df614cd6ec4bdb",
-   "name": "[HispaJAV] PFAS-043 - Convivencia entre Mujeres (Kyoko Maki, Sumire Mihara) [2160p] [75EF9260].mkv",
-   "infoHash": "669d9e7df3ca5143906f2e4092df614cd6ec4bdb",
-   "seeders": 1,
-   "nyaa_category": "JAV",
-   "link": "https://sukebei.nyaa.si/download/4758828.torrent",
-   "size": "6.84GB",
-   "poster": "",
-   "keyword": "tt-jav",
-   "first_seen": "2026-11-12T08:48:49.797959+00:00",
-   "keywords": [
-    "tt-jav"
-   ]
-  },
-  "5830568dd4c41a5095aedb98cc84a74222e89879": {
-   "id": "5830568dd4c41a5095aedb98cc84a74222e89879",
-   "name": "[HispaJAV] PFAS-040 - Trío Sexual en el Tatami (Noa Amano, Rion Izumi, Shiori Nogami) [2160p] [90AB749C].mkv",
-   "infoHash": "5830568dd4c41a5095aedb98cc84a74222e89879",
-   "seeders": 1,
-   "nyaa_category": "JAV",
-   "link": "https://sukebei.nyaa.si/download/4758827.torrent",
-   "size": "5.08GB",
-   "poster": "",
-   "keyword": "tt-jav",
-   "first_seen": "2026-11-12T08:48:49.798013+00:00",
-   "keywords": [
-    "tt-jav"
-   ]
-  },
   "3eda6afeb0f5635a5d29d3c76db62554d9037868": {
    "id": "3eda6afeb0f5635a5d29d3c76db62554d9037868",
    "name": "【VR】【8K】與愛撒嬌姪女在被窩裡緊貼著發出黏稠聲音 品嘗光滑小穴玷污的中出SEX",
@@ -22656,7 +22626,7 @@
    "keywords": [
     "泄密"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "ab35d9418d0e8a31f8fcf294cf99ea75fa1c407e": {
    "id": "ab35d9418d0e8a31f8fcf294cf99ea75fa1c407e",
@@ -29390,8 +29360,6 @@
    "84634a99c874c9fc997da64b73e4cc13d62edc2e"
   ],
   "tt-jav": [
-   "669d9e7df3ca5143906f2e4092df614cd6ec4bdb",
-   "5830568dd4c41a5095aedb98cc84a74222e89879",
    "3eda6afeb0f5635a5d29d3c76db62554d9037868",
    "e580e1dad6428c96eb512fa49dc6357a676ae259",
    "200097f70a14e15e1435acc8b4eef90ad5465814",
