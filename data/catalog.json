@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T03:57:33+00:00",
+ "updated_at": "2026-12-16T20:20:44+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -109,68 +109,8 @@
    "url": "https://sukebei.nyaa.si/?page=rss&q=tt-jav&s=seeders&o=desc"
   }
  ],
- "count": 1820,
+ "count": 1812,
  "items": {
-  "001f8a40e15b7b48affcc41d403e4a0fec975210": {
-   "id": "001f8a40e15b7b48affcc41d403e4a0fec975210",
-   "name": "【VR】【8K】對發育中的白虎小嫩穴不負責任的無套射精_1",
-   "infoHash": "001f8a40e15b7b48affcc41d403e4a0fec975210",
-   "seeders": 1,
-   "nyaa_category": "JAV",
-   "link": "https://sukebei.nyaa.si/download/4762768.torrent",
-   "size": "7.01GB",
-   "poster": "",
-   "keyword": "tt-jav",
-   "first_seen": "2026-11-16T19:32:29.202298+00:00",
-   "keywords": [
-    "tt-jav"
-   ]
-  },
-  "7b68a876b12444ca32fd7d9614c92b212480ef12": {
-   "id": "7b68a876b12444ca32fd7d9614c92b212480ef12",
-   "name": "【VR】【8K】對發育中的白虎小嫩穴不負責任的無套射精_2",
-   "infoHash": "7b68a876b12444ca32fd7d9614c92b212480ef12",
-   "seeders": 1,
-   "nyaa_category": "JAV",
-   "link": "https://sukebei.nyaa.si/download/4762769.torrent",
-   "size": "4.73GB",
-   "poster": "",
-   "keyword": "tt-jav",
-   "first_seen": "2026-11-16T19:32:29.202345+00:00",
-   "keywords": [
-    "tt-jav"
-   ]
-  },
-  "5ac2fc1b17a6e55614357d0f074642ad23bc0feb": {
-   "id": "5ac2fc1b17a6e55614357d0f074642ad23bc0feb",
-   "name": "SSNI-226",
-   "infoHash": "5ac2fc1b17a6e55614357d0f074642ad23bc0feb",
-   "seeders": 1,
-   "nyaa_category": "JAV",
-   "link": "https://www.anirena.com/torrents/01a1e435-88bb-740a-85b5-49c2f972f632.torrent",
-   "size": "1.84GB",
-   "poster": "",
-   "keyword": "tt-jav",
-   "first_seen": "2026-11-16T19:32:29.202365+00:00",
-   "keywords": [
-    "tt-jav"
-   ]
-  },
-  "e2873f80d190236ba4aa08d7dd8f2a128c0f277c": {
-   "id": "e2873f80d190236ba4aa08d7dd8f2a128c0f277c",
-   "name": "【VR】【8K】●歲生日快樂！為了祝賀來攝影工作室進行禮服拍攝的●女在試衣間惡作劇順便戳破处女膜",
-   "infoHash": "e2873f80d190236ba4aa08d7dd8f2a128c0f277c",
-   "seeders": 1,
-   "nyaa_category": "JAV",
-   "link": "https://sukebei.nyaa.si/download/4762660.torrent",
-   "size": "5.29GB",
-   "poster": "",
-   "keyword": "tt-jav",
-   "first_seen": "2026-11-16T19:32:29.202384+00:00",
-   "keywords": [
-    "tt-jav"
-   ]
-  },
   "712f9afb2d053940e329ac7cd1e85746f3f5079b": {
    "id": "712f9afb2d053940e329ac7cd1e85746f3f5079b",
    "name": "CSCT-005_LTX",
@@ -22880,14 +22820,14 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4785186",
    "size": "1.0 GiB",
-   "poster": "",
+   "poster": "https://github.com/kevinhfwang/stremio-sukebei-catalog/releases/download/covers/cb3f694d.jpg",
    "keyword": "学生",
    "first_seen": "2026-12-16T03:28:30.635937+00:00",
    "keywords": [
     "学生",
     "泄密"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "bt"
   },
   "fa588f2ca574565ec58623fd793e35e0d16b39de": {
    "id": "fa588f2ca574565ec58623fd793e35e0d16b39de",
@@ -22897,13 +22837,13 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4785981",
    "size": "426.3 MiB",
-   "poster": "",
+   "poster": "https://github.com/kevinhfwang/stremio-sukebei-catalog/releases/download/covers/fa588f2c.jpg",
    "keyword": "泄密",
    "first_seen": "2026-12-16T03:28:30.635791+00:00",
    "keywords": [
     "泄密"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "bt"
   },
   "6b6ddc0cc0dda8363b50f1ff348b58eac82ab00e": {
    "id": "6b6ddc0cc0dda8363b50f1ff348b58eac82ab00e",
@@ -24218,22 +24158,6 @@
     "国产"
    ]
   },
-  "9df8ff9770cde6cd31e66ef20796333970ccb6ef": {
-   "id": "9df8ff9770cde6cd31e66ef20796333970ccb6ef",
-   "name": "大网红国产温柔腹黑女SEddyS__z边缘控制，榨精，龟责，手足控必备",
-   "infoHash": "9df8ff9770cde6cd31e66ef20796333970ccb6ef",
-   "seeders": 1,
-   "nyaa_category": "Real Life - Videos",
-   "link": "https://sukebei.nyaa.si/view/4761826",
-   "size": "11.4 MiB",
-   "poster": "",
-   "keyword": "国产",
-   "first_seen": "2026-11-15T15:21:31.138652+00:00",
-   "keywords": [
-    "国产",
-    "网红"
-   ]
-  },
   "8d9e5fe4cd4cb2df2c954cb418f68f76ae915641": {
    "id": "8d9e5fe4cd4cb2df2c954cb418f68f76ae915641",
    "name": "国产极品TS 地味贝贝子 国产人气TS，娇小乖巧型，作品比较投入，一般不接线下，应会员要求收集，最新频道作品单体版",
@@ -24487,7 +24411,8 @@
    "first_seen": "2026-12-16T03:28:41.406146+00:00",
    "keywords": [
     "网红"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "0bfababd30326ec0ee8d47d2d5bb478f8dd0b719": {
    "id": "0bfababd30326ec0ee8d47d2d5bb478f8dd0b719",
@@ -25179,7 +25104,8 @@
    "first_seen": "2026-12-16T03:28:46.973921+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "de947748749a50ce53ed8faf0101b41b908759d5": {
    "id": "de947748749a50ce53ed8faf0101b41b908759d5",
@@ -25205,12 +25131,13 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4784861",
    "size": "1.2 GiB",
-   "poster": "",
+   "poster": "https://c0.jdbstatic.com/covers/mo/mOz42Y.jpg",
    "keyword": "学生",
    "first_seen": "2026-12-16T03:28:46.974232+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "javdb"
   },
   "1cf250842978ee00ebb2334fe1fbfd0cd9e1afd3": {
    "id": "1cf250842978ee00ebb2334fe1fbfd0cd9e1afd3",
@@ -25235,12 +25162,13 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4784133",
    "size": "1.9 GiB",
-   "poster": "",
+   "poster": "https://c0.jdbstatic.com/covers/nk/nKV4w4.jpg",
    "keyword": "学生",
    "first_seen": "2026-12-16T03:28:46.974426+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "javdb"
   },
   "efef1acdbc3ce2cce87453f1ff39eac13875f9dc": {
    "id": "efef1acdbc3ce2cce87453f1ff39eac13875f9dc",
@@ -26352,13 +26280,13 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4786696",
    "size": "881.0 MiB",
-   "poster": "",
+   "poster": "https://github.com/kevinhfwang/stremio-sukebei-catalog/releases/download/covers/7bfe21fd.jpg",
    "keyword": "反差",
    "first_seen": "2026-12-16T03:28:58.141128+00:00",
    "keywords": [
     "反差"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "bt"
   },
   "54851347cc3b57be41a4cfb95e9db6f647d5a9df": {
    "id": "54851347cc3b57be41a4cfb95e9db6f647d5a9df",
@@ -26373,7 +26301,8 @@
    "first_seen": "2026-12-16T03:28:58.141188+00:00",
    "keywords": [
     "反差"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "06ec61b289cfb0c38cd44f9d2e8daa9e431a04d2": {
    "id": "06ec61b289cfb0c38cd44f9d2e8daa9e431a04d2",
@@ -27186,37 +27115,6 @@
     "摄影师"
    ]
   },
-  "b5cf25058d5b7071b48d8ba9bd8f54856df383f6": {
-   "id": "b5cf25058d5b7071b48d8ba9bd8f54856df383f6",
-   "name": "030-野模泄密，大奶子性感身材美女模特被摄影师潜规则，露脸性爱调教(17V)",
-   "infoHash": "b5cf25058d5b7071b48d8ba9bd8f54856df383f6",
-   "seeders": 1,
-   "nyaa_category": "Real Life - Videos",
-   "link": "https://sukebei.nyaa.si/view/4762029",
-   "size": "3.3 GiB",
-   "poster": "",
-   "keyword": "摄影师",
-   "first_seen": "2026-11-15T15:21:25.723398+00:00",
-   "keywords": [
-    "摄影师",
-    "泄密"
-   ]
-  },
-  "9b21f63e55bf430bb52259127cc04cf7015bc407": {
-   "id": "9b21f63e55bf430bb52259127cc04cf7015bc407",
-   "name": "大神【摄影师B&M】高价付费群福利重金约拍，女神骚浪贱的一幕全记录",
-   "infoHash": "9b21f63e55bf430bb52259127cc04cf7015bc407",
-   "seeders": 1,
-   "nyaa_category": "Real Life - Videos",
-   "link": "https://sukebei.nyaa.si/view/4761818",
-   "size": "1.3 MiB",
-   "poster": "",
-   "keyword": "摄影师",
-   "first_seen": "2026-11-15T15:21:59.104075+00:00",
-   "keywords": [
-    "摄影师"
-   ]
-  },
   "0994fcc946d300b6e630424e5e7c23a621da8033": {
    "id": "0994fcc946d300b6e630424e5e7c23a621da8033",
    "name": "东北师范大学美术生高挑模特学妹「王雨沫」被摄影师骗上床，身着情趣内衣疯狂被肏视频流出",
@@ -27259,38 +27157,6 @@
    "keyword": "摄影师",
    "first_seen": "2026-12-16T03:29:03.712634+00:00",
    "keywords": [
-    "摄影师"
-   ]
-  },
-  "87138f31322c16ff7b4b0799be61de3ce07969f5": {
-   "id": "87138f31322c16ff7b4b0799be61de3ce07969f5",
-   "name": "0165-摄影大师【少女时代】约拍05年172大学生兼职做模特，拍着拍着学妹流水，直接跳蛋伺候暴力搞出血了",
-   "infoHash": "87138f31322c16ff7b4b0799be61de3ce07969f5",
-   "seeders": 0,
-   "nyaa_category": "Real Life - Videos",
-   "link": "https://sukebei.nyaa.si/view/4761842",
-   "size": "1013.0 MiB",
-   "poster": "",
-   "keyword": "摄影师",
-   "first_seen": "2026-11-15T15:21:42.277414+00:00",
-   "keywords": [
-    "学生",
-    "摄影师"
-   ]
-  },
-  "f4b0be920e824ebbe10599a69ff999ffb17ba579": {
-   "id": "f4b0be920e824ebbe10599a69ff999ffb17ba579",
-   "name": "0160-最新流出，艺校学生妹【骚奶雅雅】毕业无奈下海当裸模，边拍边给摄影师舔鸡巴(6V)",
-   "infoHash": "f4b0be920e824ebbe10599a69ff999ffb17ba579",
-   "seeders": 0,
-   "nyaa_category": "Real Life - Videos",
-   "link": "https://sukebei.nyaa.si/view/4761709",
-   "size": "3.6 GiB",
-   "poster": "",
-   "keyword": "摄影师",
-   "first_seen": "2026-11-15T15:21:42.277459+00:00",
-   "keywords": [
-    "学生",
     "摄影师"
    ]
   },
@@ -27609,21 +27475,6 @@
     "空姐"
    ]
   },
-  "4e8f50f591dff61502b630a66df7492e939b8675": {
-   "id": "4e8f50f591dff61502b630a66df7492e939b8675",
-   "name": "ST【AYW-21】11月11日凌晨开票大秀90代币E奶极品空姐服务乘客大棒骑乘抽插人体大喷水口交乳交黑颜特写",
-   "infoHash": "4e8f50f591dff61502b630a66df7492e939b8675",
-   "seeders": 1,
-   "nyaa_category": "Real Life - Videos",
-   "link": "https://sukebei.nyaa.si/view/4761955",
-   "size": "477.2 MiB",
-   "poster": "",
-   "keyword": "空姐",
-   "first_seen": "2026-11-15T15:22:04.537853+00:00",
-   "keywords": [
-    "空姐"
-   ]
-  },
   "c12d3561ba68e78e7724ba051b0d0f66b2e3906e": {
    "id": "c12d3561ba68e78e7724ba051b0d0f66b2e3906e",
    "name": "【快手】风骚大长腿御姐【维纳斯】私人定制 真空黑丝自摸+弹力插",
@@ -27785,6 +27636,36 @@
    "poster": "",
    "keyword": "tt-jav",
    "first_seen": "2026-12-16T03:29:15.165135+00:00",
+   "keywords": [
+    "tt-jav"
+   ]
+  },
+  "71fdd5c512e28047c3b37e8b7e25f3fd0fb70edf": {
+   "id": "71fdd5c512e28047c3b37e8b7e25f3fd0fb70edf",
+   "name": "【1080P】將小女孩3人圍住剝掉衣服灌輸所有快感的卑劣巨漢集團",
+   "infoHash": "71fdd5c512e28047c3b37e8b7e25f3fd0fb70edf",
+   "seeders": 1,
+   "nyaa_category": "JAV",
+   "link": "https://sukebei.nyaa.si/download/4787333.torrent",
+   "size": "8.57GB",
+   "poster": "",
+   "keyword": "tt-jav",
+   "first_seen": "2026-12-16T20:14:53.768234+00:00",
+   "keywords": [
+    "tt-jav"
+   ]
+  },
+  "be9f41d64df9c02fc728b1699272d2efee332740": {
+   "id": "be9f41d64df9c02fc728b1699272d2efee332740",
+   "name": "SSHN-014.mp4",
+   "infoHash": "be9f41d64df9c02fc728b1699272d2efee332740",
+   "seeders": 1,
+   "nyaa_category": "JAV",
+   "link": "https://file.nanojav.com/torrents/be9f41d64df9c02fc728b1699272d2efee332740/tokyotosho/nanojav.com.sshn-014.4gb.torrent",
+   "size": "4.47GB",
+   "poster": "",
+   "keyword": "tt-jav",
+   "first_seen": "2026-12-16T20:14:53.768282+00:00",
    "keywords": [
     "tt-jav"
    ]
@@ -28087,7 +27968,6 @@
    "9f1451471609c49cd23d260397cc53d837b0301f",
    "7992407b610be9c2578d21181763fa266495e378",
    "0ea57536fb6f29fc3488223bbaed6a11712fb56d",
-   "9df8ff9770cde6cd31e66ef20796333970ccb6ef",
    "8d9e5fe4cd4cb2df2c954cb418f68f76ae915641",
    "3cffbc2f4c4d38670d19e32591cbccd0e73c2166",
    "2f23cd75c07ce5269ccdf37a32974ece21972990",
@@ -28263,7 +28143,6 @@
    "c19ba0214f94ca244f97252c7430460af9430166",
    "1ed2e638e529510abca8f2c3aa7886fb3294f1b6",
    "e0e460ecdfd2cd26387a8ae21fb466a8269e3b08",
-   "9df8ff9770cde6cd31e66ef20796333970ccb6ef",
    "2acfc9448cb025d77d66af75a9d5d6c9bf78299b",
    "af7517a550380ac3edf153bb87452b52b5c2dd44",
    "6c3990bf7967d0dd4cddc8f5b41d0df1c7c70e6c",
@@ -28279,7 +28158,8 @@
    "c3de1fa869585beada0f95a472fea85fb6299f99",
    "da04833421a35fb57993840c76273a7bb9161796",
    "e471c66f0da8ce6eb93bba477b6288d64da71a9e",
-   "8f4c1f2b69cff380bfa58047e491fbc94f01c87e"
+   "8f4c1f2b69cff380bfa58047e491fbc94f01c87e",
+   "a65190e112ffecd65216ad66cb19c3a8313df9b9"
   ],
   "xuesheng": [
    "086ec5de1507f8e3fe3525c6cfaf34024b5de74b",
@@ -28729,8 +28609,6 @@
    "8740289380183a82238c3f209f4b3babea49cf04",
    "d69c64d6bbba46dc55f20aebc099688530854115",
    "6d1c71584f4a40cbec288a33b0b29ee42476f1b2",
-   "b5cf25058d5b7071b48d8ba9bd8f54856df383f6",
-   "9b21f63e55bf430bb52259127cc04cf7015bc407",
    "0994fcc946d300b6e630424e5e7c23a621da8033",
    "d330a1748b5e93e335836f20ecfeaa02c181fac4",
    "1cfe90dc7e01f3698e4ec7474841c1326dff3fcb",
@@ -28768,8 +28646,6 @@
    "d7972a2e263de4c0ca4984e6bd97711a4577eba8",
    "7362291cbe5c035c729cd35d9a0caec05b8b0c8d",
    "3db667b1e5342b976332c27e907a35d2d9e2cf87",
-   "87138f31322c16ff7b4b0799be61de3ce07969f5",
-   "f4b0be920e824ebbe10599a69ff999ffb17ba579",
    "3cc2868e6e0da160d1412f5baf3e6ef9609afb4b",
    "16f994e68f0a813d2b715bae0ba464cf980070a8",
    "e0fe88377653f8253081a4f5b81194f75be9ab05",
@@ -28830,7 +28706,6 @@
    "29c328e88ebf63b8cf449c15a267fe0b3b940f2f",
    "354dd3e39a51d24520396d67af323469a31c7dbd",
    "177dda5cff12bcab4fc65aef7d10b42facc58f54",
-   "4e8f50f591dff61502b630a66df7492e939b8675",
    "ed0fae27fc592558b753aa0e9cd4404030e80027",
    "08b7701205918578e72238fa426ee387c70305a5",
    "8340a51e4012ea9d6dd8c6f1cd3bf391597e6115",
@@ -28888,10 +28763,6 @@
    "fee6c05cc149586d891aead3ec96db9c62be5fd8"
   ],
   "tt-jav": [
-   "001f8a40e15b7b48affcc41d403e4a0fec975210",
-   "7b68a876b12444ca32fd7d9614c92b212480ef12",
-   "5ac2fc1b17a6e55614357d0f074642ad23bc0feb",
-   "e2873f80d190236ba4aa08d7dd8f2a128c0f277c",
    "712f9afb2d053940e329ac7cd1e85746f3f5079b",
    "95e7ff2c54650f8385cb4b3075c86c99f567df1c",
    "785536798d5c0b048406a4cd6d3d1d4dddb86401",
@@ -28966,7 +28837,9 @@
    "eb6b1f859e1b076934e7bbfac5d4a5d0ba7c7c91",
    "b896c2d8ffa9e027704f24ae1fb8771f7e86780e",
    "58ca8fd224f418ec660bab245abda210c77fc6d0",
-   "c1836e916617db86dfbed51e028c6891b9a1f969"
+   "c1836e916617db86dfbed51e028c6891b9a1f969",
+   "71fdd5c512e28047c3b37e8b7e25f3fd0fb70edf",
+   "be9f41d64df9c02fc728b1699272d2efee332740"
   ]
  }
 }
