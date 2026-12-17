@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T20:20:44+00:00",
+ "updated_at": "2026-12-17T06:28:10+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -109,7 +109,7 @@
    "url": "https://sukebei.nyaa.si/?page=rss&q=tt-jav&s=seeders&o=desc"
   }
  ],
- "count": 1812,
+ "count": 1813,
  "items": {
   "712f9afb2d053940e329ac7cd1e85746f3f5079b": {
    "id": "712f9afb2d053940e329ac7cd1e85746f3f5079b",
@@ -21001,7 +21001,7 @@
    "keywords": [
     "学生"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "d7c76483b73264141e95799a211151737377a8dd": {
    "id": "d7c76483b73264141e95799a211151737377a8dd",
@@ -22859,7 +22859,8 @@
    "keywords": [
     "反差",
     "泄密"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "b93808332423f663f258b6a185c5eb99a9bdbae0": {
    "id": "b93808332423f663f258b6a185c5eb99a9bdbae0",
@@ -23988,7 +23989,8 @@
    "first_seen": "2026-12-16T03:28:36.019263+00:00",
    "keywords": [
     "国产"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "9c91ec566a8417da8bbbaf31a0328fdc2f1eb0c8": {
    "id": "9c91ec566a8417da8bbbaf31a0328fdc2f1eb0c8",
@@ -24004,7 +24006,8 @@
    "keywords": [
     "国产",
     "学生"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "80a1d5787d5292cc98314a38197ded5abc6e088b": {
    "id": "80a1d5787d5292cc98314a38197ded5abc6e088b",
@@ -24412,7 +24415,7 @@
    "keywords": [
     "网红"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "0bfababd30326ec0ee8d47d2d5bb478f8dd0b719": {
    "id": "0bfababd30326ec0ee8d47d2d5bb478f8dd0b719",
@@ -25152,7 +25155,8 @@
    "first_seen": "2026-12-16T03:28:46.974090+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "540e9fed4427d6a3d6202a13cdd9f7672fea6b2e": {
    "id": "540e9fed4427d6a3d6202a13cdd9f7672fea6b2e",
@@ -25193,12 +25197,13 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4784036",
    "size": "1.2 GiB",
-   "poster": "",
+   "poster": "https://c0.jdbstatic.com/covers/kk/kKJeZJ.jpg",
    "keyword": "学生",
    "first_seen": "2026-12-16T03:28:46.974444+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "javdb"
   },
   "812c6781dcff271613fff079a7257f38e5db0cfc": {
    "id": "812c6781dcff271613fff079a7257f38e5db0cfc",
@@ -27669,6 +27674,21 @@
    "keywords": [
     "tt-jav"
    ]
+  },
+  "259a7627fef702990c3ad37c736ee4e570092d79": {
+   "id": "259a7627fef702990c3ad37c736ee4e570092d79",
+   "name": "KMHR-044.mp4",
+   "infoHash": "259a7627fef702990c3ad37c736ee4e570092d79",
+   "seeders": 1,
+   "nyaa_category": "JAV",
+   "link": "https://file.nanojav.com/torrents/259a7627fef702990c3ad37c736ee4e570092d79/tokyotosho/nanojav.com.kmhr-044.1gb.torrent",
+   "size": "1.34GB",
+   "poster": "",
+   "keyword": "tt-jav",
+   "first_seen": "2026-12-17T06:16:34.287152+00:00",
+   "keywords": [
+    "tt-jav"
+   ]
   }
  },
  "catalogs": {
@@ -28839,7 +28859,8 @@
    "58ca8fd224f418ec660bab245abda210c77fc6d0",
    "c1836e916617db86dfbed51e028c6891b9a1f969",
    "71fdd5c512e28047c3b37e8b7e25f3fd0fb70edf",
-   "be9f41d64df9c02fc728b1699272d2efee332740"
+   "be9f41d64df9c02fc728b1699272d2efee332740",
+   "259a7627fef702990c3ad37c736ee4e570092d79"
   ]
  }
 }
