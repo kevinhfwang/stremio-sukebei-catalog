@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T14:54:43+00:00",
+ "updated_at": "2026-12-17T22:03:43+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -111,21 +111,6 @@
  ],
  "count": 1918,
  "items": {
-  "95e7ff2c54650f8385cb4b3075c86c99f567df1c": {
-   "id": "95e7ff2c54650f8385cb4b3075c86c99f567df1c",
-   "name": "【VR】【8K】在雅加達鐵路娼寮找到的安妮ちゃん 147cm",
-   "infoHash": "95e7ff2c54650f8385cb4b3075c86c99f567df1c",
-   "seeders": 1,
-   "nyaa_category": "JAV",
-   "link": "https://sukebei.nyaa.si/download/4763411.torrent",
-   "size": "5.87GB",
-   "poster": "",
-   "keyword": "tt-jav",
-   "first_seen": "2026-11-17T18:59:47.556854+00:00",
-   "keywords": [
-    "tt-jav"
-   ]
-  },
   "0495a44bc7de6d5a6f15279d15f8904a4f18c84b": {
    "id": "0495a44bc7de6d5a6f15279d15f8904a4f18c84b",
    "name": "122-吃瓜~中国美术学院张颂佳慧 zsjhzsjh和Gattouz0打桩，激烈按头暴操， 骚货爽到腿软尖叫",
@@ -27689,7 +27674,8 @@
    "first_seen": "2026-12-17T14:51:59.223503+00:00",
    "keywords": [
     "泄密"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "b1c65eba6931c4213de694ef30d7625bfc5f7662": {
    "id": "b1c65eba6931c4213de694ef30d7625bfc5f7662",
@@ -27704,7 +27690,8 @@
    "first_seen": "2026-12-17T14:51:59.223465+00:00",
    "keywords": [
     "泄密"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "afaca1750b57dcc0f6d46459ca5a4088bbebd031": {
    "id": "afaca1750b57dcc0f6d46459ca5a4088bbebd031",
@@ -28117,7 +28104,8 @@
    "first_seen": "2026-12-17T14:52:10.113004+00:00",
    "keywords": [
     "网红"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "ef26065bbc9e82c47aa50b81ed7386ae8a84d2c5": {
    "id": "ef26065bbc9e82c47aa50b81ed7386ae8a84d2c5",
@@ -28296,14 +28284,14 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4787427",
    "size": "1.2 GiB",
-   "poster": "",
+   "poster": "https://github.com/kevinhfwang/stremio-sukebei-catalog/releases/download/covers/2f52f7dc.jpg",
    "keyword": "反差",
    "first_seen": "2026-12-17T14:52:15.723254+00:00",
    "keywords": [
     "反差",
     "学生"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "bt"
   },
   "c4b241dc0863cb39f36bc98d5d98698f72e019e9": {
    "id": "c4b241dc0863cb39f36bc98d5d98698f72e019e9",
@@ -28334,7 +28322,8 @@
    "first_seen": "2026-12-17T14:52:15.723091+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "9030379d6c91b52695d37259c90cc9bf981ffa4b": {
    "id": "9030379d6c91b52695d37259c90cc9bf981ffa4b",
@@ -28787,7 +28776,8 @@
    "first_seen": "2026-12-17T14:52:26.954290+00:00",
    "keywords": [
     "反差"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "a9199a0e58b14267c351e69bd7b53a2951b635d6": {
    "id": "a9199a0e58b14267c351e69bd7b53a2951b635d6",
@@ -29280,6 +29270,21 @@
    "poster": "",
    "keyword": "tt-jav",
    "first_seen": "2026-12-17T14:52:44.045725+00:00",
+   "keywords": [
+    "tt-jav"
+   ]
+  },
+  "bbdfc8aa1d61e9db455c78945692ed5cdac847b7": {
+   "id": "bbdfc8aa1d61e9db455c78945692ed5cdac847b7",
+   "name": "【1080P】看起來認真的樸素女子讓大個子大叔射精操控龜頭插入淪為俘虜的最愛中出小不點_1",
+   "infoHash": "bbdfc8aa1d61e9db455c78945692ed5cdac847b7",
+   "seeders": 1,
+   "nyaa_category": "JAV",
+   "link": "https://sukebei.nyaa.si/download/4788314.torrent",
+   "size": "3.28GB",
+   "poster": "",
+   "keyword": "tt-jav",
+   "first_seen": "2026-12-17T21:54:11.736220+00:00",
    "keywords": [
     "tt-jav"
    ]
@@ -30402,7 +30407,6 @@
    "4e8f50f591dff61502b630a66df7492e939b8675"
   ],
   "tt-jav": [
-   "95e7ff2c54650f8385cb4b3075c86c99f567df1c",
    "785536798d5c0b048406a4cd6d3d1d4dddb86401",
    "c11883566ac9dad5720867f35022d864aa1d3ed8",
    "e56075a1779a1d052ded88f5f93cc4e6e3d79f2c",
@@ -30479,7 +30483,8 @@
    "71fdd5c512e28047c3b37e8b7e25f3fd0fb70edf",
    "be9f41d64df9c02fc728b1699272d2efee332740",
    "259a7627fef702990c3ad37c736ee4e570092d79",
-   "6087aa4cd2c09da7cde1145173520a314be5e443"
+   "6087aa4cd2c09da7cde1145173520a314be5e443",
+   "bbdfc8aa1d61e9db455c78945692ed5cdac847b7"
   ]
  }
 }
