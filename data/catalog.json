@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T22:16:38+00:00",
+ "updated_at": "2026-12-19T05:53:54+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -109,7 +109,7 @@
    "url": "https://sukebei.nyaa.si/?page=rss&q=tt-jav&s=seeders&o=desc"
   }
  ],
- "count": 1760,
+ "count": 1761,
  "items": {
   "ed21519214357bd65de46f6cfb36139ec5a7b434": {
    "id": "ed21519214357bd65de46f6cfb36139ec5a7b434",
@@ -23010,7 +23010,7 @@
    "keywords": [
     "学生"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "f2e0e89b41ae3317d7b752cf58c5701e0ddf0065": {
    "id": "f2e0e89b41ae3317d7b752cf58c5701e0ddf0065",
@@ -24611,7 +24611,7 @@
    "keywords": [
     "摄影师"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "e8d3eacb83dc343ab7738eddbb7c106072dc7c7a": {
    "id": "e8d3eacb83dc343ab7738eddbb7c106072dc7c7a",
@@ -25326,7 +25326,7 @@
     "学生",
     "泄密"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "91c458cca175416c68bb410a8a83c82825814ed4": {
    "id": "91c458cca175416c68bb410a8a83c82825814ed4",
@@ -25343,7 +25343,7 @@
     "学生",
     "泄密"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "4c0eb0f455f6f79c39614d84b7e1ff96651700dc": {
    "id": "4c0eb0f455f6f79c39614d84b7e1ff96651700dc",
@@ -25358,7 +25358,8 @@
    "first_seen": "2026-12-17T14:51:59.223599+00:00",
    "keywords": [
     "泄密"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "c85e62e96210d09591fa96dea5e6c98178744654": {
    "id": "c85e62e96210d09591fa96dea5e6c98178744654",
@@ -25957,7 +25958,8 @@
    "first_seen": "2026-12-17T14:52:15.723298+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "0472483db23a90be815aaca5d9f71dd1a981395e": {
    "id": "0472483db23a90be815aaca5d9f71dd1a981395e",
@@ -26878,6 +26880,21 @@
    "poster": "",
    "keyword": "tt-jav",
    "first_seen": "2026-12-17T21:54:11.736220+00:00",
+   "keywords": [
+    "tt-jav"
+   ]
+  },
+  "91b7d263ee4e454b668755e0607a970c69bde3d3": {
+   "id": "91b7d263ee4e454b668755e0607a970c69bde3d3",
+   "name": "【1080P】看起來認真的樸素女子讓大個子大叔射精操控龜頭插入淪為俘虜的最愛中出小不點_2",
+   "infoHash": "91b7d263ee4e454b668755e0607a970c69bde3d3",
+   "seeders": 1,
+   "nyaa_category": "JAV",
+   "link": "https://sukebei.nyaa.si/download/4789439.torrent",
+   "size": "3.48GB",
+   "poster": "",
+   "keyword": "tt-jav",
+   "first_seen": "2026-12-19T05:28:46.532296+00:00",
    "keywords": [
     "tt-jav"
    ]
@@ -28050,7 +28067,8 @@
    "be9f41d64df9c02fc728b1699272d2efee332740",
    "259a7627fef702990c3ad37c736ee4e570092d79",
    "6087aa4cd2c09da7cde1145173520a314be5e443",
-   "bbdfc8aa1d61e9db455c78945692ed5cdac847b7"
+   "bbdfc8aa1d61e9db455c78945692ed5cdac847b7",
+   "91b7d263ee4e454b668755e0607a970c69bde3d3"
   ]
  }
 }
