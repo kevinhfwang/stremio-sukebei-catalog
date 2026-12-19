@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T05:53:54+00:00",
+ "updated_at": "2026-12-19T15:45:25+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -109,7 +109,7 @@
    "url": "https://sukebei.nyaa.si/?page=rss&q=tt-jav&s=seeders&o=desc"
   }
  ],
- "count": 1761,
+ "count": 1763,
  "items": {
   "ed21519214357bd65de46f6cfb36139ec5a7b434": {
    "id": "ed21519214357bd65de46f6cfb36139ec5a7b434",
@@ -20425,7 +20425,8 @@
    "first_seen": "2026-12-16T03:28:30.635630+00:00",
    "keywords": [
     "泄密"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "54d84ef04fe5f5008211ef5ca7d9990b6c0f9d81": {
    "id": "54d84ef04fe5f5008211ef5ca7d9990b6c0f9d81",
@@ -21534,13 +21535,13 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4785036",
    "size": "7.3 GiB",
-   "poster": "",
+   "poster": "https://github.com/kevinhfwang/stremio-sukebei-catalog/releases/download/covers/0079de27.jpg",
    "keyword": "国产",
    "first_seen": "2026-12-16T03:28:36.019263+00:00",
    "keywords": [
     "国产"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "bt"
   },
   "9c91ec566a8417da8bbbaf31a0328fdc2f1eb0c8": {
    "id": "9c91ec566a8417da8bbbaf31a0328fdc2f1eb0c8",
@@ -25359,7 +25360,7 @@
    "keywords": [
     "泄密"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "c85e62e96210d09591fa96dea5e6c98178744654": {
    "id": "c85e62e96210d09591fa96dea5e6c98178744654",
@@ -25959,7 +25960,7 @@
    "keywords": [
     "学生"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "0472483db23a90be815aaca5d9f71dd1a981395e": {
    "id": "0472483db23a90be815aaca5d9f71dd1a981395e",
@@ -26895,6 +26896,36 @@
    "poster": "",
    "keyword": "tt-jav",
    "first_seen": "2026-12-19T05:28:46.532296+00:00",
+   "keywords": [
+    "tt-jav"
+   ]
+  },
+  "d6f587a1950f159f4d0ac202510d84182c3906ed": {
+   "id": "d6f587a1950f159f4d0ac202510d84182c3906ed",
+   "name": "【1080P】看起來認真的樸素女子讓大個子大叔射精操控龜頭插入淪為俘虜的最愛中出小不點_3",
+   "infoHash": "d6f587a1950f159f4d0ac202510d84182c3906ed",
+   "seeders": 1,
+   "nyaa_category": "JAV",
+   "link": "https://sukebei.nyaa.si/download/4789761.torrent",
+   "size": "3.39GB",
+   "poster": "",
+   "keyword": "tt-jav",
+   "first_seen": "2026-12-19T15:28:50.021656+00:00",
+   "keywords": [
+    "tt-jav"
+   ]
+  },
+  "2fde594eef7cef184c8b5306a90a9d28f2707662": {
+   "id": "2fde594eef7cef184c8b5306a90a9d28f2707662",
+   "name": "tkmj-001",
+   "infoHash": "2fde594eef7cef184c8b5306a90a9d28f2707662",
+   "seeders": 1,
+   "nyaa_category": "JAV",
+   "link": "https://www.anirena.com/torrents/01a28d85-d880-7030-8dd3-e74b4bc88d5f.torrent",
+   "size": "1.64GB",
+   "poster": "",
+   "keyword": "tt-jav",
+   "first_seen": "2026-12-19T15:28:50.021709+00:00",
    "keywords": [
     "tt-jav"
    ]
@@ -28068,7 +28099,9 @@
    "259a7627fef702990c3ad37c736ee4e570092d79",
    "6087aa4cd2c09da7cde1145173520a314be5e443",
    "bbdfc8aa1d61e9db455c78945692ed5cdac847b7",
-   "91b7d263ee4e454b668755e0607a970c69bde3d3"
+   "91b7d263ee4e454b668755e0607a970c69bde3d3",
+   "d6f587a1950f159f4d0ac202510d84182c3906ed",
+   "2fde594eef7cef184c8b5306a90a9d28f2707662"
   ]
  }
 }
