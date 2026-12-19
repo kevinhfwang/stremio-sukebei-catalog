@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T15:45:25+00:00",
+ "updated_at": "2026-12-19T21:14:28+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -20426,7 +20426,7 @@
    "keywords": [
     "泄密"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "54d84ef04fe5f5008211ef5ca7d9990b6c0f9d81": {
    "id": "54d84ef04fe5f5008211ef5ca7d9990b6c0f9d81",
@@ -25975,7 +25975,8 @@
    "first_seen": "2026-12-17T14:52:15.723188+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "faecd89701492bc5e13d653e896f42b571b66f62": {
    "id": "faecd89701492bc5e13d653e896f42b571b66f62",
