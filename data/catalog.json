@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T21:14:28+00:00",
+ "updated_at": "2026-12-20T05:22:06+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -109,7 +109,7 @@
    "url": "https://sukebei.nyaa.si/?page=rss&q=tt-jav&s=seeders&o=desc"
   }
  ],
- "count": 1763,
+ "count": 1764,
  "items": {
   "ed21519214357bd65de46f6cfb36139ec5a7b434": {
    "id": "ed21519214357bd65de46f6cfb36139ec5a7b434",
@@ -5779,7 +5779,8 @@
    "first_seen": "2026-11-29T05:40:03.380034+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "18b2e16429b1f2ea99d443d476adb37b4cd50142": {
    "id": "18b2e16429b1f2ea99d443d476adb37b4cd50142",
@@ -26930,6 +26931,21 @@
    "keywords": [
     "tt-jav"
    ]
+  },
+  "456d752c5553151f6ae34084ee093d9a4f04379b": {
+   "id": "456d752c5553151f6ae34084ee093d9a4f04379b",
+   "name": "waaa-086-LTX",
+   "infoHash": "456d752c5553151f6ae34084ee093d9a4f04379b",
+   "seeders": 1,
+   "nyaa_category": "JAV",
+   "link": "https://www.anirena.com/torrents/01a290f5-b9ad-7180-b467-7bfe34cc91f5.torrent",
+   "size": "2.35GB",
+   "poster": "",
+   "keyword": "tt-jav",
+   "first_seen": "2026-12-20T05:18:04.566245+00:00",
+   "keywords": [
+    "tt-jav"
+   ]
   }
  },
  "catalogs": {
@@ -28102,7 +28118,8 @@
    "bbdfc8aa1d61e9db455c78945692ed5cdac847b7",
    "91b7d263ee4e454b668755e0607a970c69bde3d3",
    "d6f587a1950f159f4d0ac202510d84182c3906ed",
-   "2fde594eef7cef184c8b5306a90a9d28f2707662"
+   "2fde594eef7cef184c8b5306a90a9d28f2707662",
+   "456d752c5553151f6ae34084ee093d9a4f04379b"
   ]
  }
 }
