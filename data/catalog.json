@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T07:16:50+00:00",
+ "updated_at": "2026-12-22T17:41:05+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
