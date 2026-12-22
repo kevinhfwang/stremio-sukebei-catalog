@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T19:12:22+00:00",
+ "updated_at": "2026-12-22T07:16:50+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -111,21 +111,6 @@
  ],
  "count": 1748,
  "items": {
-  "089665a060c005d7ec4fe16facbd22b4a478f6b5": {
-   "id": "089665a060c005d7ec4fe16facbd22b4a478f6b5",
-   "name": "ROYD-376-LTX",
-   "infoHash": "089665a060c005d7ec4fe16facbd22b4a478f6b5",
-   "seeders": 1,
-   "nyaa_category": "JAV",
-   "link": "https://www.anirena.com/torrents/01a20187-dbd2-70ef-829c-8af6ec523814.torrent",
-   "size": "3.1GB",
-   "poster": "",
-   "keyword": "tt-jav",
-   "first_seen": "2026-11-22T06:44:01.990598+00:00",
-   "keywords": [
-    "tt-jav"
-   ]
-  },
   "2cf5e731cab30d3999c36999f31ec4dce4de983c": {
    "id": "2cf5e731cab30d3999c36999f31ec4dce4de983c",
    "name": "【VR】【8K】最喜歡我的狡猾小不點們在秘密地點天真無邪肥皂遊戲！～勤奮交替騎乘位滑溜溜肉棒爭奪戰～_2",
@@ -26706,6 +26691,21 @@
    "keywords": [
     "tt-jav"
    ]
+  },
+  "0dad67c866d8cde6f94ef424e7c89541878ca059": {
+   "id": "0dad67c866d8cde6f94ef424e7c89541878ca059",
+   "name": "KMHRS-012.mp4",
+   "infoHash": "0dad67c866d8cde6f94ef424e7c89541878ca059",
+   "seeders": 1,
+   "nyaa_category": "JAV",
+   "link": "https://file.nanojav.com/torrents/0dad67c866d8cde6f94ef424e7c89541878ca059/tokyotosho/nanojav.com.kmhrs-012.5gb.torrent",
+   "size": "5.2GB",
+   "poster": "",
+   "keyword": "tt-jav",
+   "first_seen": "2026-12-22T07:14:33.593731+00:00",
+   "keywords": [
+    "tt-jav"
+   ]
   }
  },
  "catalogs": {
@@ -27804,7 +27804,6 @@
    "4e8f50f591dff61502b630a66df7492e939b8675"
   ],
   "tt-jav": [
-   "089665a060c005d7ec4fe16facbd22b4a478f6b5",
    "2cf5e731cab30d3999c36999f31ec4dce4de983c",
    "844bfee4c90f4b24fc974b5c3ec19dab1d0e62e1",
    "41a6b282872111cbd89f946cbadc37d67030fef6",
@@ -27863,7 +27862,8 @@
    "2fde594eef7cef184c8b5306a90a9d28f2707662",
    "456d752c5553151f6ae34084ee093d9a4f04379b",
    "253b10b6d9303ff9c23ce8531e8338643973439b",
-   "ea67be32dd3cfe2a126572b0f719197a2909fb31"
+   "ea67be32dd3cfe2a126572b0f719197a2909fb31",
+   "0dad67c866d8cde6f94ef424e7c89541878ca059"
   ]
  }
 }
