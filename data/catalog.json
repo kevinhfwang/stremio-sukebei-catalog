@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T15:58:52+00:00",
+ "updated_at": "2026-12-23T23:13:25+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -28424,13 +28424,13 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4790156",
    "size": "609.6 MiB",
-   "poster": "",
+   "poster": "https://github.com/kevinhfwang/stremio-sukebei-catalog/releases/download/covers/bc03b524.jpg",
    "keyword": "学生",
    "first_seen": "2026-12-23T15:30:45.447781+00:00",
    "keywords": [
     "学生"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "bt"
   },
   "f2a109b18fafaf86803f60a8c179fe561d3ca24e": {
    "id": "f2a109b18fafaf86803f60a8c179fe561d3ca24e",
@@ -28477,7 +28477,8 @@
    "first_seen": "2026-12-23T15:30:41.606506+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "02634dfca13345632d3810288663c2c621088b23": {
    "id": "02634dfca13345632d3810288663c2c621088b23",
@@ -28580,12 +28581,13 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4790264",
    "size": "1.3 GiB",
-   "poster": "",
+   "poster": "https://c0.jdbstatic.com/covers/82/82Owma.jpg",
    "keyword": "学生",
    "first_seen": "2026-12-23T15:30:41.606663+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "javdb"
   },
   "df612c5e29dc578c75d2554d7b4663ffc4e489ae": {
    "id": "df612c5e29dc578c75d2554d7b4663ffc4e489ae",
@@ -29425,13 +29427,13 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4790139",
    "size": "405.8 MiB",
-   "poster": "",
+   "poster": "https://github.com/kevinhfwang/stremio-sukebei-catalog/releases/download/covers/d1d56bae.jpg",
    "keyword": "直播",
    "first_seen": "2026-12-23T15:30:47.356859+00:00",
    "keywords": [
     "直播"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "bt"
   },
   "7e8c632209e7558d9286156299d37de5bfec8714": {
    "id": "7e8c632209e7558d9286156299d37de5bfec8714",
@@ -29582,7 +29584,8 @@
    "first_seen": "2026-12-23T15:30:52.730811+00:00",
    "keywords": [
     "反差"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "8a2a457139eeddb9e8a7e97da08d10038ce3a1fd": {
    "id": "8a2a457139eeddb9e8a7e97da08d10038ce3a1fd",
@@ -29597,7 +29600,8 @@
    "first_seen": "2026-12-23T15:30:52.730968+00:00",
    "keywords": [
     "反差"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "1628eaf28b939112401d520b659472639d835958": {
    "id": "1628eaf28b939112401d520b659472639d835958",
@@ -30589,7 +30593,8 @@
    "first_seen": "2026-12-23T15:31:03.671509+00:00",
    "keywords": [
     "空姐"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "7a3be0176039c0f1ba6898034c0df78e0ee20542": {
    "id": "7a3be0176039c0f1ba6898034c0df78e0ee20542",
