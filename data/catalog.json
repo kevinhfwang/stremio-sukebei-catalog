@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T17:56:00+00:00",
+ "updated_at": "2026-12-24T23:22:36+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -26784,7 +26784,7 @@
    "keywords": [
     "泄密"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "f426c12abb1cabcdede1d9b8bac846999634bd25": {
    "id": "f426c12abb1cabcdede1d9b8bac846999634bd25",
@@ -28541,13 +28541,13 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4791768",
    "size": "2.5 GiB",
-   "poster": "",
+   "poster": "https://github.com/kevinhfwang/stremio-sukebei-catalog/releases/download/covers/ef61e4cc.jpg",
    "keyword": "学生",
    "first_seen": "2026-12-23T15:30:41.606356+00:00",
    "keywords": [
     "学生"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "bt"
   },
   "5701e107690689fb47650264b002286ddb590585": {
    "id": "5701e107690689fb47650264b002286ddb590585",
@@ -28610,7 +28610,8 @@
    "first_seen": "2026-12-23T15:30:41.606707+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "f7356719fb12b76332cfa7f4e3c6c8cf04dd9c95": {
    "id": "f7356719fb12b76332cfa7f4e3c6c8cf04dd9c95",
@@ -28625,7 +28626,8 @@
    "first_seen": "2026-12-23T15:30:41.606317+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "d6203d1fa261ff39f4d1c3856f9b8b409bc74cf5": {
    "id": "d6203d1fa261ff39f4d1c3856f9b8b409bc74cf5",
@@ -29624,7 +29626,8 @@
    "first_seen": "2026-12-23T15:30:52.731056+00:00",
    "keywords": [
     "反差"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "29f489a57c4397da633bcd48fc24b5e9274ec630": {
    "id": "29f489a57c4397da633bcd48fc24b5e9274ec630",
@@ -29639,7 +29642,8 @@
    "first_seen": "2026-12-23T15:30:52.730865+00:00",
    "keywords": [
     "反差"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "8d7a39a086a3611581b74fef643d75e9d5114d0b": {
    "id": "8d7a39a086a3611581b74fef643d75e9d5114d0b",
