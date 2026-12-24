@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T23:13:25+00:00",
+ "updated_at": "2026-12-24T07:02:15+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -26766,7 +26766,8 @@
    "keywords": [
     "反差",
     "泄密"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "6151eac6e8e8d3874a022cb9c945d5ac79e53317": {
    "id": "6151eac6e8e8d3874a022cb9c945d5ac79e53317",
@@ -28493,7 +28494,8 @@
    "first_seen": "2026-12-23T15:30:43.512085+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "c9365c21c7411168e678e021a710f0c37ded7dfb": {
    "id": "c9365c21c7411168e678e021a710f0c37ded7dfb",
@@ -28524,7 +28526,8 @@
    "first_seen": "2026-12-23T15:30:41.606204+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "ef61e4cc4ca9f3b8d795c24ac913a3db68bacf25": {
    "id": "ef61e4cc4ca9f3b8d795c24ac913a3db68bacf25",
@@ -29595,13 +29598,13 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4791923",
    "size": "1.5 GiB",
-   "poster": "",
+   "poster": "https://github.com/kevinhfwang/stremio-sukebei-catalog/releases/download/covers/8a2a4571.jpg",
    "keyword": "反差",
    "first_seen": "2026-12-23T15:30:52.730968+00:00",
    "keywords": [
     "反差"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "bt"
   },
   "1628eaf28b939112401d520b659472639d835958": {
    "id": "1628eaf28b939112401d520b659472639d835958",
@@ -30427,7 +30430,8 @@
    "first_seen": "2026-12-23T15:30:58.310973+00:00",
    "keywords": [
     "摄影师"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "8e1bcdc68cc1994b7f45729cfca9470a6aa435b3": {
    "id": "8e1bcdc68cc1994b7f45729cfca9470a6aa435b3",
@@ -30588,13 +30592,13 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4792010",
    "size": "1.3 GiB",
-   "poster": "",
+   "poster": "https://github.com/kevinhfwang/stremio-sukebei-catalog/releases/download/covers/155e4005.jpg",
    "keyword": "空姐",
    "first_seen": "2026-12-23T15:31:03.671509+00:00",
    "keywords": [
     "空姐"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "bt"
   },
   "7a3be0176039c0f1ba6898034c0df78e0ee20542": {
    "id": "7a3be0176039c0f1ba6898034c0df78e0ee20542",
