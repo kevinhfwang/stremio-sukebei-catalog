@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T07:02:15+00:00",
+ "updated_at": "2026-12-24T17:56:00+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -109,7 +109,7 @@
    "url": "https://sukebei.nyaa.si/?page=rss&q=tt-jav&s=seeders&o=desc"
   }
  ],
- "count": 2019,
+ "count": 2020,
  "items": {
   "41a6b282872111cbd89f946cbadc37d67030fef6": {
    "id": "41a6b282872111cbd89f946cbadc37d67030fef6",
@@ -26690,7 +26690,8 @@
    "first_seen": "2026-12-23T15:30:19.906610+00:00",
    "keywords": [
     "吃瓜"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "a8a938421b76ba350e7becceb60a740da5e93c27": {
    "id": "a8a938421b76ba350e7becceb60a740da5e93c27",
@@ -26760,14 +26761,14 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4792550",
    "size": "893.6 MiB",
-   "poster": "",
+   "poster": "https://github.com/kevinhfwang/stremio-sukebei-catalog/releases/download/covers/f67bfdfd.jpg",
    "keyword": "反差",
    "first_seen": "2026-12-23T15:30:25.248999+00:00",
    "keywords": [
     "反差",
     "泄密"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "bt"
   },
   "6151eac6e8e8d3874a022cb9c945d5ac79e53317": {
    "id": "6151eac6e8e8d3874a022cb9c945d5ac79e53317",
@@ -26782,7 +26783,8 @@
    "first_seen": "2026-12-23T15:30:25.248910+00:00",
    "keywords": [
     "泄密"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "f426c12abb1cabcdede1d9b8bac846999634bd25": {
    "id": "f426c12abb1cabcdede1d9b8bac846999634bd25",
@@ -26797,7 +26799,8 @@
    "first_seen": "2026-12-23T15:30:25.248921+00:00",
    "keywords": [
     "泄密"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "4f1c50be9f4ed042e751cd617c02f922be8f5a11": {
    "id": "4f1c50be9f4ed042e751cd617c02f922be8f5a11",
@@ -27749,7 +27752,8 @@
    "first_seen": "2026-12-23T15:30:30.623879+00:00",
    "keywords": [
     "国产"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "00ed345c138fe39b93a144a2af683801023e8fdf": {
    "id": "00ed345c138fe39b93a144a2af683801023e8fdf",
@@ -28542,7 +28546,8 @@
    "first_seen": "2026-12-23T15:30:41.606356+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "5701e107690689fb47650264b002286ddb590585": {
    "id": "5701e107690689fb47650264b002286ddb590585",
@@ -30824,6 +30829,21 @@
    "keywords": [
     "tt-jav"
    ]
+  },
+  "d594856f13c77dea0237ad92a15780930fb65215": {
+   "id": "d594856f13c77dea0237ad92a15780930fb65215",
+   "name": "KMHR-035_HD.mp4",
+   "infoHash": "d594856f13c77dea0237ad92a15780930fb65215",
+   "seeders": 1,
+   "nyaa_category": "JAV",
+   "link": "https://file.nanojav.com/torrents/d594856f13c77dea0237ad92a15780930fb65215/tokyotosho/nanojav.com.kmhr-035.4gb.torrent",
+   "size": "4.25GB",
+   "poster": "",
+   "keyword": "tt-jav",
+   "first_seen": "2026-12-24T17:02:39.488953+00:00",
+   "keywords": [
+    "tt-jav"
+   ]
   }
  },
  "catalogs": {
@@ -32035,7 +32055,8 @@
    "ea67be32dd3cfe2a126572b0f719197a2909fb31",
    "0dad67c866d8cde6f94ef424e7c89541878ca059",
    "405ec49d4a9af57832e68e1c7aa8e3429eb0348f",
-   "ecc46df86d0eccfcc8f4bbb88591ac445c3fd8de"
+   "ecc46df86d0eccfcc8f4bbb88591ac445c3fd8de",
+   "d594856f13c77dea0237ad92a15780930fb65215"
   ]
  }
 }
