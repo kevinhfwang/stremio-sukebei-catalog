@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T06:59:55+00:00",
+ "updated_at": "2026-12-25T17:33:11+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -109,7 +109,7 @@
    "url": "https://sukebei.nyaa.si/?page=rss&q=tt-jav&s=seeders&o=desc"
   }
  ],
- "count": 2015,
+ "count": 2016,
  "items": {
   "444d682d6621c68c0153eda51e7735250c9c81f2": {
    "id": "444d682d6621c68c0153eda51e7735250c9c81f2",
@@ -26743,7 +26743,7 @@
     "学生",
     "泄密"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "747580b1225fd54cf9a5fbd640e63d3843c5e754": {
    "id": "747580b1225fd54cf9a5fbd640e63d3843c5e754",
@@ -27846,7 +27846,8 @@
    "first_seen": "2026-12-23T15:30:36.053814+00:00",
    "keywords": [
     "网红"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "658d2fb1ef219f27666f2ecbfc589b90b4768d94": {
    "id": "658d2fb1ef219f27666f2ecbfc589b90b4768d94",
@@ -28570,7 +28571,8 @@
    "keywords": [
     "反差",
     "学生"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "e44526ba4c446e9317147faa12005e694945db0e": {
    "id": "e44526ba4c446e9317147faa12005e694945db0e",
@@ -30775,6 +30777,21 @@
    "keywords": [
     "tt-jav"
    ]
+  },
+  "69288e1c5cfd612a58a4c3729ca4e622bb9b62b9": {
+   "id": "69288e1c5cfd612a58a4c3729ca4e622bb9b62b9",
+   "name": "【1080P】明明約好考試結束後就做愛…女友被蘿莉控教師下春藥出汗發情變成嚴重受虐狂 在我學習期間一直阿嘿顏高潮中出度過",
+   "infoHash": "69288e1c5cfd612a58a4c3729ca4e622bb9b62b9",
+   "seeders": 1,
+   "nyaa_category": "JAV",
+   "link": "https://sukebei.nyaa.si/download/4794264.torrent",
+   "size": "6.51GB",
+   "poster": "",
+   "keyword": "tt-jav",
+   "first_seen": "2026-12-25T17:04:00.960982+00:00",
+   "keywords": [
+    "tt-jav"
+   ]
   }
  },
  "catalogs": {
@@ -31982,7 +31999,8 @@
    "0dad67c866d8cde6f94ef424e7c89541878ca059",
    "405ec49d4a9af57832e68e1c7aa8e3429eb0348f",
    "ecc46df86d0eccfcc8f4bbb88591ac445c3fd8de",
-   "d594856f13c77dea0237ad92a15780930fb65215"
+   "d594856f13c77dea0237ad92a15780930fb65215",
+   "69288e1c5cfd612a58a4c3729ca4e622bb9b62b9"
   ]
  }
 }
