@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T17:33:11+00:00",
+ "updated_at": "2026-12-25T23:11:52+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -27841,13 +27841,13 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4791099",
    "size": "437.0 MiB",
-   "poster": "",
+   "poster": "https://github.com/kevinhfwang/stremio-sukebei-catalog/releases/download/covers/710eede6.jpg",
    "keyword": "网红",
    "first_seen": "2026-12-23T15:30:36.053814+00:00",
    "keywords": [
     "网红"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "bt"
   },
   "658d2fb1ef219f27666f2ecbfc589b90b4768d94": {
    "id": "658d2fb1ef219f27666f2ecbfc589b90b4768d94",
@@ -29587,7 +29587,8 @@
    "first_seen": "2026-12-23T15:30:52.730752+00:00",
    "keywords": [
     "反差"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "229e3c7b08915916591e88ace6e3218c7fe67783": {
    "id": "229e3c7b08915916591e88ace6e3218c7fe67783",
