@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:45:58+00:00",
+ "updated_at": "2026-12-26T22:02:13+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -109,23 +109,8 @@
    "url": "https://sukebei.nyaa.si/?page=rss&q=tt-jav&s=seeders&o=desc"
   }
  ],
- "count": 2015,
+ "count": 2014,
  "items": {
-  "835d2e9b345ed88d5959319d972137f611019c1e": {
-   "id": "835d2e9b345ed88d5959319d972137f611019c1e",
-   "name": "【1080P】作為逃課的懲罰，正在進行內射性交 身高146公分的嬌小美少女",
-   "infoHash": "835d2e9b345ed88d5959319d972137f611019c1e",
-   "seeders": 1,
-   "nyaa_category": "JAV",
-   "link": "https://sukebei.nyaa.si/download/4771875.torrent",
-   "size": "4.13GB",
-   "poster": "",
-   "keyword": "tt-jav",
-   "first_seen": "2026-11-26T19:45:52.536036+00:00",
-   "keywords": [
-    "tt-jav"
-   ]
-  },
   "ff1538c1e708a1c6741a6bbd66eaa6154068567e": {
    "id": "ff1538c1e708a1c6741a6bbd66eaa6154068567e",
    "name": "SSPD-130_uncensored.mp4",
@@ -31930,7 +31915,6 @@
    "03152d4fab2a3787c54dbefb680aa53c612bbab5"
   ],
   "tt-jav": [
-   "835d2e9b345ed88d5959319d972137f611019c1e",
    "ff1538c1e708a1c6741a6bbd66eaa6154068567e",
    "fa36cbca98cfb8d234294b6bd683473245fa55e6",
    "fec7a614e1074a027fc644ccdb71cf519f93660a",
