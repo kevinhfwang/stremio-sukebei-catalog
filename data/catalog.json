@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T17:08:57+00:00",
+ "updated_at": "2026-12-27T22:25:03+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -109,23 +109,8 @@
    "url": "https://sukebei.nyaa.si/?page=rss&q=tt-jav&s=seeders&o=desc"
   }
  ],
- "count": 2014,
+ "count": 2013,
  "items": {
-  "ff1538c1e708a1c6741a6bbd66eaa6154068567e": {
-   "id": "ff1538c1e708a1c6741a6bbd66eaa6154068567e",
-   "name": "SSPD-130_uncensored.mp4",
-   "infoHash": "ff1538c1e708a1c6741a6bbd66eaa6154068567e",
-   "seeders": 1,
-   "nyaa_category": "JAV",
-   "link": "https://file.nanojav.com/torrents/ff1538c1e708a1c6741a6bbd66eaa6154068567e/tokyotosho/nanojav.com.sspd-130.6gb.torrent",
-   "size": "6.07GB",
-   "poster": "",
-   "keyword": "tt-jav",
-   "first_seen": "2026-11-27T19:25:31.277823+00:00",
-   "keywords": [
-    "tt-jav"
-   ]
-  },
   "fa36cbca98cfb8d234294b6bd683473245fa55e6": {
    "id": "fa36cbca98cfb8d234294b6bd683473245fa55e6",
    "name": "【1080P】無論多少次都想玷污松井日奈子",
@@ -31915,7 +31900,6 @@
    "03152d4fab2a3787c54dbefb680aa53c612bbab5"
   ],
   "tt-jav": [
-   "ff1538c1e708a1c6741a6bbd66eaa6154068567e",
    "fa36cbca98cfb8d234294b6bd683473245fa55e6",
    "fec7a614e1074a027fc644ccdb71cf519f93660a",
    "a76dcc4f076e16519c86a603c02de1072c103f04",
