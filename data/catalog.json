@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T18:26:26+00:00",
+ "updated_at": "2026-12-30T07:20:30+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -111,21 +111,6 @@
  ],
  "count": 1441,
  "items": {
-  "0d306833b7f8b9702fbcf91c247e5181a8940222": {
-   "id": "0d306833b7f8b9702fbcf91c247e5181a8940222",
-   "name": "【1080P】背後位舒服到高潮不停的蘿●塔美少女種付性交4小時",
-   "infoHash": "0d306833b7f8b9702fbcf91c247e5181a8940222",
-   "seeders": 1,
-   "nyaa_category": "JAV",
-   "link": "https://sukebei.nyaa.si/download/4774400.torrent",
-   "size": "11.64GB",
-   "poster": "",
-   "keyword": "tt-jav",
-   "first_seen": "2026-11-29T18:18:25.730433+00:00",
-   "keywords": [
-    "tt-jav"
-   ]
-  },
   "4b840b95154d11215c09525d2eee3fe26efb67fe": {
    "id": "4b840b95154d11215c09525d2eee3fe26efb67fe",
    "name": "【1080P】今天我們也是大叔們的肉便器",
@@ -18003,7 +17988,7 @@
    "keywords": [
     "泄密"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "5f0cf88662bcbeb6fd518e2efa1b7c712aa792a0": {
    "id": "5f0cf88662bcbeb6fd518e2efa1b7c712aa792a0",
@@ -18020,7 +18005,7 @@
     "反差",
     "泄密"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "9263a876ee32d4db421caa03bbd8e28c9c6081a7": {
    "id": "9263a876ee32d4db421caa03bbd8e28c9c6081a7",
@@ -18037,7 +18022,7 @@
     "学生",
     "泄密"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "7ac63fd539d1a10b26106924243b054ffb69ac73": {
    "id": "7ac63fd539d1a10b26106924243b054ffb69ac73",
@@ -19110,7 +19095,8 @@
    "keywords": [
     "反差",
     "网红"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "368badf70a86c9646d44b9c51b7d138e97366c24": {
    "id": "368badf70a86c9646d44b9c51b7d138e97366c24",
@@ -19829,13 +19815,13 @@
    "nyaa_category": "Real Life - Videos",
    "link": "https://sukebei.nyaa.si/view/4792644",
    "size": "988.9 MiB",
-   "poster": "",
+   "poster": "https://github.com/kevinhfwang/stremio-sukebei-catalog/releases/download/covers/e44526ba.jpg",
    "keyword": "学生",
    "first_seen": "2026-12-23T15:30:41.606184+00:00",
    "keywords": [
     "学生"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "bt"
   },
   "27aa3353bab977c56fd2167d79f55affc64b9856": {
    "id": "27aa3353bab977c56fd2167d79f55affc64b9856",
@@ -20852,7 +20838,7 @@
    "keywords": [
     "反差"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "8da185448c1752519dae804fecddcc65ea0fd195": {
    "id": "8da185448c1752519dae804fecddcc65ea0fd195",
@@ -22087,6 +22073,21 @@
    "keywords": [
     "tt-jav"
    ]
+  },
+  "618b938f7f3a47ebffae8faa7c6109685a554d52": {
+   "id": "618b938f7f3a47ebffae8faa7c6109685a554d52",
+   "name": "TMDI-088.mp4",
+   "infoHash": "618b938f7f3a47ebffae8faa7c6109685a554d52",
+   "seeders": 1,
+   "nyaa_category": "JAV",
+   "link": "https://file.nanojav.com/torrents/618b938f7f3a47ebffae8faa7c6109685a554d52/tokyotosho/nanojav.com.tmdi-088.1gb.torrent",
+   "size": "1.15GB",
+   "poster": "",
+   "keyword": "tt-jav",
+   "first_seen": "2026-12-30T06:35:38.382287+00:00",
+   "keywords": [
+    "tt-jav"
+   ]
   }
  },
  "catalogs": {
@@ -23028,7 +23029,6 @@
    "03152d4fab2a3787c54dbefb680aa53c612bbab5"
   ],
   "tt-jav": [
-   "0d306833b7f8b9702fbcf91c247e5181a8940222",
    "4b840b95154d11215c09525d2eee3fe26efb67fe",
    "10f3bfb31ce357420686c3c04eb85c81263ea0fa",
    "0152d51a2584d1db13a836ce8be178e33d095ec7",
@@ -23080,7 +23080,8 @@
    "69288e1c5cfd612a58a4c3729ca4e622bb9b62b9",
    "29602e5f162fb71eea4d0fe48445323e67961c0b",
    "ebf755f2e7333ae226855efb528bb88d923208fb",
-   "2a526242f001f6a7e351e9f0ad2d1e12bb0e5078"
+   "2a526242f001f6a7e351e9f0ad2d1e12bb0e5078",
+   "618b938f7f3a47ebffae8faa7c6109685a554d52"
   ]
  }
 }
