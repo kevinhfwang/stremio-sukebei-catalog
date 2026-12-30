@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T07:20:30+00:00",
+ "updated_at": "2026-12-30T17:57:00+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -109,7 +109,7 @@
    "url": "https://sukebei.nyaa.si/?page=rss&q=tt-jav&s=seeders&o=desc"
   }
  ],
- "count": 1441,
+ "count": 1442,
  "items": {
   "4b840b95154d11215c09525d2eee3fe26efb67fe": {
    "id": "4b840b95154d11215c09525d2eee3fe26efb67fe",
@@ -19096,7 +19096,7 @@
     "反差",
     "网红"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "368badf70a86c9646d44b9c51b7d138e97366c24": {
    "id": "368badf70a86c9646d44b9c51b7d138e97366c24",
@@ -19836,7 +19836,8 @@
    "first_seen": "2026-12-23T15:30:41.606273+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "2c66acca096fee264da5ccdb286e414b0ec66eb9": {
    "id": "2c66acca096fee264da5ccdb286e414b0ec66eb9",
@@ -19851,7 +19852,8 @@
    "first_seen": "2026-12-23T15:30:41.606734+00:00",
    "keywords": [
     "学生"
-   ]
+   ],
+   "cover_status": "noimg"
   },
   "f236ea051c9bdb08c01321b88d57ff6d4dfe5835": {
    "id": "f236ea051c9bdb08c01321b88d57ff6d4dfe5835",
@@ -21787,7 +21789,8 @@
    "first_seen": "2026-12-23T15:31:03.671456+00:00",
    "keywords": [
     "空姐"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "10ad7922c403653550946c2468182081a99ddf48": {
    "id": "10ad7922c403653550946c2468182081a99ddf48",
@@ -21802,7 +21805,8 @@
    "first_seen": "2026-12-23T15:31:03.671528+00:00",
    "keywords": [
     "空姐"
-   ]
+   ],
+   "cover_status": "failed:1"
   },
   "b670f4101056da06fb203b7481790a5a9bb9162d": {
    "id": "b670f4101056da06fb203b7481790a5a9bb9162d",
@@ -22085,6 +22089,21 @@
    "poster": "",
    "keyword": "tt-jav",
    "first_seen": "2026-12-30T06:35:38.382287+00:00",
+   "keywords": [
+    "tt-jav"
+   ]
+  },
+  "65e6eb5702af0057cb84cf246d65a68934cefbf7": {
+   "id": "65e6eb5702af0057cb84cf246d65a68934cefbf7",
+   "name": "【1080P】黏著糾纏偷拍精神不安定女子昏●強●",
+   "infoHash": "65e6eb5702af0057cb84cf246d65a68934cefbf7",
+   "seeders": 1,
+   "nyaa_category": "JAV",
+   "link": "https://sukebei.nyaa.si/download/4798467.torrent",
+   "size": "8.07GB",
+   "poster": "",
+   "keyword": "tt-jav",
+   "first_seen": "2026-12-30T17:21:31.421486+00:00",
    "keywords": [
     "tt-jav"
    ]
@@ -23081,7 +23100,8 @@
    "29602e5f162fb71eea4d0fe48445323e67961c0b",
    "ebf755f2e7333ae226855efb528bb88d923208fb",
    "2a526242f001f6a7e351e9f0ad2d1e12bb0e5078",
-   "618b938f7f3a47ebffae8faa7c6109685a554d52"
+   "618b938f7f3a47ebffae8faa7c6109685a554d52",
+   "65e6eb5702af0057cb84cf246d65a68934cefbf7"
   ]
  }
 }
