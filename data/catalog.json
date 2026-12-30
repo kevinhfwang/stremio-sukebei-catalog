@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T17:57:00+00:00",
+ "updated_at": "2026-12-30T23:57:01+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -19837,7 +19837,7 @@
    "keywords": [
     "学生"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "2c66acca096fee264da5ccdb286e414b0ec66eb9": {
    "id": "2c66acca096fee264da5ccdb286e414b0ec66eb9",
@@ -21790,7 +21790,7 @@
    "keywords": [
     "空姐"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "10ad7922c403653550946c2468182081a99ddf48": {
    "id": "10ad7922c403653550946c2468182081a99ddf48",
@@ -21806,7 +21806,7 @@
    "keywords": [
     "空姐"
    ],
-   "cover_status": "failed:1"
+   "cover_status": "failed:9"
   },
   "b670f4101056da06fb203b7481790a5a9bb9162d": {
    "id": "b670f4101056da06fb203b7481790a5a9bb9162d",
