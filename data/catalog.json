@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T18:07:16+00:00",
+ "updated_at": "2026-12-31T23:52:08+00:00",
  "config": {
   "feed_template": "https://sukebei.nyaa.si/?page=rss&q={keyword}&s=seeders&o=desc",
   "per_keyword_limit": 150,
@@ -109,7 +109,7 @@
    "url": "https://sukebei.nyaa.si/?page=rss&q=tt-jav&s=seeders&o=desc"
   }
  ],
- "count": 1440,
+ "count": 1441,
  "items": {
   "0152d51a2584d1db13a836ce8be178e33d095ec7": {
    "id": "0152d51a2584d1db13a836ce8be178e33d095ec7",
@@ -22077,6 +22077,21 @@
    "keywords": [
     "tt-jav"
    ]
+  },
+  "e060989fab4739e677eb3149f7fb74aed639fc91": {
+   "id": "e060989fab4739e677eb3149f7fb74aed639fc91",
+   "name": "MYBA-022.mp4",
+   "infoHash": "e060989fab4739e677eb3149f7fb74aed639fc91",
+   "seeders": 1,
+   "nyaa_category": "JAV",
+   "link": "https://file.nanojav.com/torrents/e060989fab4739e677eb3149f7fb74aed639fc91/tokyotosho/nanojav.com.myba-022.5gb.torrent",
+   "size": "4.84GB",
+   "poster": "",
+   "keyword": "tt-jav",
+   "first_seen": "2026-12-31T23:24:50.580098+00:00",
+   "keywords": [
+    "tt-jav"
+   ]
   }
  },
  "catalogs": {
@@ -23069,7 +23084,8 @@
    "ebf755f2e7333ae226855efb528bb88d923208fb",
    "2a526242f001f6a7e351e9f0ad2d1e12bb0e5078",
    "618b938f7f3a47ebffae8faa7c6109685a554d52",
-   "65e6eb5702af0057cb84cf246d65a68934cefbf7"
+   "65e6eb5702af0057cb84cf246d65a68934cefbf7",
+   "e060989fab4739e677eb3149f7fb74aed639fc91"
   ]
  }
 }
